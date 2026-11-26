@@ -28,7 +28,9 @@ Ganti port bila 3000 terpakai: `PORT=3010 npm start`
 
 ```
 DB_HOST, DB_PORT, DB_USER, DB_PASS, DB_NAME   koneksi database
-WHACENTER_DEVICE_ID, WHACENTER_BASE           kirim WhatsApp
+WA_PROVIDER                                   gateway WA: whacenter (bawaan) / waha
+WHACENTER_DEVICE_ID, WHACENTER_BASE           kirim WhatsApp lewat Whacenter
+WAHA_URL, WAHA_API_KEY, WAHA_SESSION          kirim WhatsApp lewat WAHA sendiri
 PERIODE_TAHUN, PERIODE_BULAN                  override periode (kosong = bulan berjalan)
 USER_INPUT_ID                                 nilai kolom user_input (default 10)
 IZINKAN_TULIS_METERAN=false                   jadikan input meteran simulasi saja
